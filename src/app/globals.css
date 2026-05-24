@@ -1,0 +1,33 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy: #0A2240; --command: #0F3460; --amber: #E8A020;
+  --mist: #E8F0F8; --warm: #F7F6F2; --slate: #7A8FA6;
+  --red: #C0392B; --green: #27AE60; --border: #E0E8F0; --gold: #F5C842;
+}
+html, body { height: 100%; font-family: Inter, -apple-system, sans-serif; background: var(--warm); color: var(--navy); -webkit-font-smoothing: antialiased; }
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+button, input, textarea, select { font-family: Inter, -apple-system, sans-serif; }
+input[type="text"],input[type="email"],input[type="password"],input[type="number"],input[type="date"],textarea,select { width: 100%; border: 0.5px solid var(--border); border-radius: 7px; padding: 9px 11px; font-size: 13px; background: var(--warm); color: var(--navy); outline: none; transition: border-color 0.15s; }
+input:focus,textarea:focus,select:focus { border-color: var(--command); background: #fff; box-shadow: 0 0 0 3px rgba(15,52,96,0.08); }
+a { text-decoration: none; color: inherit; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; border: none; transition: opacity 0.12s; white-space: nowrap; font-family: inherit; }
+.btn:active { opacity: 0.85; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-primary { background: var(--command); color: #fff; }
+.btn-amber { background: var(--amber); color: #fff; }
+.btn-ghost { background: transparent; color: var(--command); border: 1.5px solid var(--command); }
+.btn-mist { background: var(--mist); color: var(--command); }
+.btn-green { background: var(--green); color: #fff; }
+.btn-danger { background: var(--red); color: #fff; }
+.btn-sm { padding: 5px 11px; font-size: 11px; border-radius: 6px; }
+.card { background: #fff; border-radius: 10px; border: 0.5px solid var(--border); padding: 16px 18px; }
+.drop-zone { border: 2px dashed var(--command); border-radius: 12px; padding: 32px 20px; text-align: center; background: var(--mist); cursor: pointer; transition: all 0.2s; }
+.drop-zone:hover,.drop-zone.dragging { border-color: var(--amber); background: #FEF3CD; }
+.chat-bubble-ai { background: #fff; border: 0.5px solid var(--border); border-radius: 0 10px 10px 10px; padding: 10px 14px; font-size: 12px; line-height: 1.65; color: var(--navy); max-width: 82%; }
+.chat-bubble-user { background: var(--command); border-radius: 10px 0 10px 10px; padding: 10px 14px; font-size: 12px; line-height: 1.65; color: #fff; max-width: 75%; }
+.form-group { margin-bottom: 16px; }
+@keyframes spin { to { transform: rotate(360deg) } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fadeIn 0.2s ease; }
